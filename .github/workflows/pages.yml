@@ -29,7 +29,7 @@ jobs:
 
       - name: Stage static website
         run: |
-          for file in index.html style.css robots.txt sitemap.xml llms.txt images/tomotoru-characters.jpg; do
+          for file in index.html style.css favicon.png robots.txt sitemap.xml llms.txt images/tomotoru-characters.jpg; do
             test -s "$file"
             install -D -m 644 "$file" "_site/$file"
           done
