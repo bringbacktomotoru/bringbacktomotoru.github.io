@@ -1,0 +1,169 @@
+:root {
+  color: #303e35;
+  background: #fff9ef;
+  font-family: system-ui, sans-serif;
+  line-height: 1.55;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  width: min(100% - 2rem, 58rem);
+  margin-inline: auto;
+  padding-block: clamp(2.5rem, 8vw, 6rem) 3rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr minmax(12rem, 19rem);
+  align-items: center;
+  gap: 2rem;
+  padding-bottom: clamp(2rem, 6vw, 4rem);
+  border-bottom: 1px solid #decbba;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  color: #793745;
+  font-size: 0.875rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.12;
+}
+
+h1,
+h2 {
+  font-family: Georgia, serif;
+}
+
+h1 {
+  font-size: clamp(2.75rem, 7vw, 5rem);
+}
+
+h1 span {
+  display: block;
+  color: #793745;
+}
+
+.intro {
+  max-width: 39ch;
+  margin: 1rem 0 0;
+  font-size: 1.125rem;
+}
+
+.hero-art {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+section {
+  margin-top: clamp(2rem, 5vw, 3rem);
+}
+
+h2 {
+  font-size: clamp(1.8rem, 5vw, 2.75rem);
+}
+
+.section-intro {
+  margin: 0.625rem 0 1.5rem;
+}
+
+.downloads {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1rem, 4vw, 1.75rem);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  background: var(--tint);
+}
+
+.offline {
+  --tint: #edf3e9;
+  --border: #a7bda8;
+  --accent: #355c49;
+}
+
+.online {
+  --tint: #fcecee;
+  --border: #dbafb6;
+  --accent: #793745;
+}
+
+.card h3 {
+  color: var(--accent);
+  font-size: 1.375rem;
+}
+
+.card p {
+  margin: 0.625rem 0 1.25rem;
+}
+
+a {
+  color: #793745;
+  text-underline-offset: 0.2em;
+}
+
+.button {
+  margin-top: auto;
+  padding: 0.65rem 1rem;
+  border-radius: 0.75rem;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 3px solid #303e35;
+  outline-offset: 4px;
+}
+
+.card .filename {
+  margin: 0.5rem 0 0;
+  overflow-wrap: anywhere;
+  font-size: 0.875rem;
+}
+
+.release-link {
+  margin: 1.25rem 0 0;
+}
+
+@media (max-width: 42rem) {
+  .hero,
+  .downloads {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    gap: 1rem;
+  }
+
+  .hero-art {
+    max-width: 13rem;
+  }
+}
