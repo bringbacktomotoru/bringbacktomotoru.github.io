@@ -1,0 +1,10 @@
+# Bring Back Tomotoru
+
+> A fan-led revival of Tomotoru, the Android game also known as Hello Kitty Happy Life.
+
+## Project and downloads
+
+- [Bring Back Tomotoru](https://bringbacktomotoru.github.io/): The project homepage and a comparison of the two Android APKs.
+- [Offline APK](https://github.com/bringbacktomotoru/builds/releases/latest/download/tomotoru-offline.apk): `tomotoru-offline.apk` has a built-in server, works without internet, and keeps progress on the device.
+- [Online APK](https://github.com/bringbacktomotoru/builds/releases/latest/download/tomotoru-online.apk): `tomotoru-online.apk` requires internet and connects to a server maintained by the project maintainer.
+- [Release archive](https://github.com/bringbacktomotoru/builds/releases): Browse past APK releases in the project's builds repository.

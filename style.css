@@ -16,12 +16,12 @@ body {
 .page {
   width: min(100% - 2rem, 58rem);
   margin-inline: auto;
-  padding-block: clamp(2.5rem, 8vw, 6rem) 3rem;
+  padding-block: clamp(2rem, 6vw, 4.5rem) 3rem;
 }
 
 .hero {
   display: grid;
-  grid-template-columns: 1fr minmax(12rem, 19rem);
+  grid-template-columns: 1fr minmax(14rem, 24rem);
   align-items: center;
   gap: 2rem;
   padding-bottom: clamp(2rem, 6vw, 4rem);
@@ -68,6 +68,7 @@ h1 span {
   display: block;
   width: 100%;
   height: auto;
+  border-radius: 1.25rem;
 }
 
 section {
@@ -164,6 +165,6 @@ a:focus-visible {
   }
 
   .hero-art {
-    max-width: 13rem;
+    max-width: 24rem;
   }
 }
