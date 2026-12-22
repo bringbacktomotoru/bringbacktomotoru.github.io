@@ -30,6 +30,7 @@ GitHub Actions deploys the static site to GitHub Pages when changes are pushed t
 - [Game](https://github.com/bringbacktomotoru/game) — game preservation project and installation guidance
 - [Offline app](https://github.com/bringbacktomotoru/offline) — offline app implementation
 - [Server](https://github.com/bringbacktomotoru/server) — online service
+- [Textures](https://github.com/bringbacktomotoru/textures) — editable PNG textures and Blender-ready 3D models
 - [Tools](https://github.com/bringbacktomotoru/tools) — project tools
 
 ## Contributing and security
